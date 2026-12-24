@@ -14,8 +14,6 @@ API data gym dengan FastAPI dan PostgreSQL. Semua kode ada di `main.py`, config 
 
 ## Setup
 
-Butuh Git dan Python 3.10 ke atas. Ikuti bagian sesuai sistem operasi. Ganti `<url-repo>` dengan alamat repo ini.
-
 ### Windows (PowerShell)
 
 1. Unduh installer PostgreSQL dari https://www.postgresql.org/download/windows/ dan jalankan. Catat password user `postgres` yang dibuat, biarkan port `5432`. Stack Builder di akhir instalasi boleh dilewati.
@@ -23,7 +21,7 @@ Butuh Git dan Python 3.10 ke atas. Ikuti bagian sesuai sistem operasi. Ganti `<u
 2. Clone repo:
 
    ```powershell
-   git clone <url-repo> body-gym
+   git clone https://github.com/zhank48/BodyGymAPI.git
    cd body-gym
    ```
 
